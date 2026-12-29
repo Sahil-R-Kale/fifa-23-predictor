@@ -8,8 +8,8 @@ Subsequently, a regression model was trained for predicting the ratings for the 
 
 The model was then optimised and used to predict the "Defending", "Passing" and "Shooting" stat in the "FIFA 23" game using records from the 2021/22 season gone by.
 
-**The detailed project workflow and description of the process used is given in the ipynb file titled "fifa-23-ratings-predictor.ipynb".
-To view a complete list of predicted ratings for each position, check out the "Results" folder.**
+**The detailed project workflow and description of the process used is given in the ipynb file titled "fifa-23-ratings-predictor.ipynb".**
+To view a complete list of predicted ratings for each position, check out the "Results" folder.
 
 Dataset used for the project was taken from the following resources:
 1. FBRef Football Statistics Website
